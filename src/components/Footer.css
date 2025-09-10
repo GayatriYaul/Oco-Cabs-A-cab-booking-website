@@ -1,0 +1,33 @@
+.footer-section {
+  background: #000;
+  color: white;
+  padding: 50px 20px;
+}
+
+.footer-box h5 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 8px;
+}
+
+.footer-box p {
+  margin: 5px 0;
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #1e90ff;
+}

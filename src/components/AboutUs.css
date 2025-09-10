@@ -1,0 +1,50 @@
+.about-us-section {
+  background: url("../images/world.png") no-repeat center top;
+  background-size: cover;
+  padding: 60px 20px 80px 20px;
+  text-align: center;
+
+  margin-top: -200px;   /* adjust spacing */
+  position: relative;
+  z-index: 1;
+}
+
+.about-us-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Limit text to 2 lines */
+.about-us-section p {
+  font-size: 16px;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;      /* show only 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Read More button */
+/* Read More button - same as OcoCabs */
+.read-more-btn {
+  background-color: transparent;
+  color: #d4a017;           /* golden text */
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 5px;
+  border: 1px solid #d4a017;  /* golden border */
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease-in-out;
+}
+
+.read-more-btn:hover {
+  background-color: #d4a017; /* fill golden on hover */
+  color: #fff;               /* white text on hover */
+}

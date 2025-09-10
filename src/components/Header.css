@@ -1,0 +1,9 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff; /* same as ococabs top bar */
+  z-index: 9999;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* small shadow for effect */
+}

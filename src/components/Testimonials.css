@@ -1,0 +1,15 @@
+.testimonials-section {
+  background-color: #1f2428;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #fff;
+  display: inline-block;
+}
+
+.dot.active {
+  background-color: #c9973a; /* gold like your design */
+}

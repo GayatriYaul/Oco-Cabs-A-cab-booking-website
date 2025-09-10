@@ -1,0 +1,40 @@
+.navbar-nav .nav-link {
+  all: unset;               /* reset ALL Bootstrap defaults */
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  padding: 5px 12px;         /* fixed spacing */
+  line-height: 1.2;          /* stable baseline */
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #f7c500;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+.navbar-nav {
+  position: relative;
+}
+
+.underline {
+  position: absolute;
+  bottom: 0;
+  height: 2px;
+  
+}
+
